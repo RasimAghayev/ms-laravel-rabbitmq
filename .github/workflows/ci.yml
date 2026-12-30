@@ -6,9 +6,9 @@ name: CI
 # runner.
 on:
   push:
-    branches: [main]
+    branches: [test, preview, main]
   pull_request:
-    branches: [main]
+    branches: [test, preview, main]
 
 # The pipeline only reads the repository. It never publishes anything and
 # never writes to the GitHub API.
