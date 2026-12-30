@@ -4,7 +4,7 @@
 # base - pinned PHP-FPM runtime + the system packages/extensions every later
 # stage needs. Nothing application-specific lives here.
 # ---------------------------------------------------------------------------
-FROM php:8.5-fpm-alpine@sha256:951fb5b1780219b81d5daffa4cebef8e0077c537f3893d9790a5dfcd66ca334d AS base
+FROM php:8.6-fpm-alpine@sha256:c4b07d9447585a52c9a8436ef86b416be68c9ba69cc6cfc174ad5a274be76499 AS base
 
 # apk upgrade picks up any Alpine 3.24 security patch released after this
 # base image tag was last built (e.g. zlib/musl point releases) - scanned
