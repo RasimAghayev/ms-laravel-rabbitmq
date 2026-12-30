@@ -38,7 +38,7 @@ services:
       retries: 10
 
   rabbitmq:
-    image: rabbitmq:4.4.0-management-alpine@sha256:6cb708876a6163c93f1e5af03a649db13765027ff7a7d775c01a63b6a80545ee
+    image: rabbitmq:4.4.1-management-alpine@sha256:b5a3e82ef53a56a0dc58584ccc9dac4bcf475078475fe023c13ed8abe26a7aae
     container_name: rabbitmq
     environment:
       RABBITMQ_DEFAULT_USER: ${RABBITMQ_USER}
